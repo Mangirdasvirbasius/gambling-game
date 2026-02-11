@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid meet">
+  <g fill="#b91c1c">
+    <path d="M94 174c-2-18 20-48 52-54 34-6 60 10 86 18 28 9 54 2 78-6 34-11 60-24 96-18 38 6 70 38 70 76 0 56-68 94-132 108-48 10-128 14-181-6-42-17-82-44-98-126z" opacity="0.98"/>
+    <circle cx="420" cy="60" r="10" />
+    <circle cx="480" cy="92" r="6" />
+    <circle cx="520" cy="38" r="8" />
+  </g>
+</svg>

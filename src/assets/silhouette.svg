@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid meet">
+  <g fill="#0b0b0b">
+    <path d="M300 40c36 0 68 24 80 56 8 22 12 44 12 66 0 52-16 86-48 112-32 26-64 38-80 38s-48-12-80-38c-32-26-48-60-48-112 0-22 4-44 12-66 12-32 44-56 80-56z"/>
+    <rect x="240" y="260" width="120" height="40" rx="12"/>
+  </g>
+</svg>
